@@ -19,8 +19,8 @@ Python, pandas, Matplotlib, Seaborn, scikit-learn, Power BI
 ## Results
 | Segment | Customers | Membership (years) | Yearly spend |
 |---|---|---|---|
-| Regular Customers | 251 | 2.9 | $438 |
-| Loyal High Spenders | 249 | 4.2 | $561 |
+| Regular Customers | 267 | 2.9 | $441 |
+| Loyal High Spenders | 233 | 4.2 | $565 |
 
 - Membership length has the strongest link with yearly spend (0.81).
 - Time on website is almost the same in both segments.
