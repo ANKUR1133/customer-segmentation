@@ -1,9 +1,12 @@
 # customer-segmentation
 Customer segmentation using Python, K-Means and Power BI
 
+## Dashboard
+![Dashboard](dashboard.png)
+
 # Customer Segmentation Analysis
 
- It groups 500 customers by behaviour and yearly spend, using a practice dataset.
+It groups 500 customers by behaviour and yearly spend, using a practice dataset.
 
 ## Tools
 Python, pandas, Matplotlib, Seaborn, scikit-learn, Power BI
@@ -33,5 +36,3 @@ Python, pandas, Matplotlib, Seaborn, scikit-learn, Power BI
 ## Limitations
 The elbow was not sharp, so the segments may overlap.
 
-## Dashboard
-![Dashboard](dashboard.png)
