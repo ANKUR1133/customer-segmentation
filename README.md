@@ -1,4 +1,4 @@
-# customer-segmentation
+# Customer-Segmentation
 Customer segmentation using Python, K-Means and Power BI
 
 ## Dashboard
